@@ -16,13 +16,13 @@ export default function Home() {
       >
         <p className="text-sm font-semibold uppercase tracking-[0.3em] mb-10"
           style={{ background: "linear-gradient(135deg, #F43F5E, #B92C9B)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text" }}>
-          Aerial
+          Butler AI
         </p>
         <h1 className="text-5xl sm:text-6xl md:text-7xl font-light leading-[1.08] tracking-tight max-w-4xl text-[#f2ede2] mb-6">
           Every other hotel says{" "}
           <em className="not-italic" style={{ background: "linear-gradient(135deg, #F43F5E, #B92C9B)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text" }}>"let me check."</em>
           <br />
-          Aerial just answers.
+          Butler AI just answers.
         </h1>
         <p className="text-xl sm:text-2xl text-[#9a9a9e] font-light mt-6 mb-14 tracking-wide">
           Your hotel. Voice-activated.
@@ -53,7 +53,7 @@ export default function Home() {
           <div className="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-[#F43F5E]/12">
             <div className="px-0 sm:px-10 pb-12 sm:pb-0 sm:pr-12">
               <p className="text-sm font-semibold uppercase tracking-[0.2em] mb-5" style={{ background: "linear-gradient(135deg, #F43F5E, #B92C9B)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text" }}>
-                Aerial knows the shelf.
+                Butler AI knows the shelf.
               </p>
               <p className="text-lg text-[#9a9a9e] font-light leading-relaxed">
                 Live inventory. What&apos;s in stock right now, what&apos;s running low,
@@ -62,19 +62,19 @@ export default function Home() {
             </div>
             <div className="px-0 sm:px-10 py-12 sm:py-0">
               <p className="text-sm font-semibold uppercase tracking-[0.2em] mb-5" style={{ background: "linear-gradient(135deg, #F43F5E, #B92C9B)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text" }}>
-                Aerial knows the guest.
+                Butler AI knows the guest.
               </p>
               <p className="text-lg text-[#9a9a9e] font-light leading-relaxed">
                 Drink preferences. Order history. The context a great bartender carries
-                in their head — Aerial carries it everywhere.
+                in their head — Butler AI carries it everywhere.
               </p>
             </div>
             <div className="px-0 sm:px-10 pt-12 sm:pt-0 sm:pl-12">
               <p className="text-sm font-semibold uppercase tracking-[0.2em] mb-5" style={{ background: "linear-gradient(135deg, #F43F5E, #B92C9B)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text" }}>
-                Aerial connects them.
+                Butler AI connects them.
               </p>
               <p className="text-lg text-[#9a9a9e] font-light leading-relaxed">
-                The Macallan 18 is in stock. The guest prefers it neat. Aerial surfaces
+                The Macallan 18 is in stock. The guest prefers it neat. Butler AI surfaces
                 that moment through voice before anyone has to ask.
               </p>
             </div>
@@ -88,7 +88,7 @@ export default function Home() {
       {/* ── FOOTER ─────────────────────────────────────────────────────────── */}
       <footer className="border-t border-[#F43F5E]/12 px-6 py-14 text-center">
         <p className="text-sm text-[#565656]">
-          Aerial powered by{" "}
+          Butler AI powered by{" "}
           <a
             href="https://parlevel.com"
             target="_blank"

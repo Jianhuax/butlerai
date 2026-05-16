@@ -72,7 +72,7 @@ function SignInForm() {
         <div className="mb-10 flex flex-col items-center gap-4 text-center">
           <p className="text-sm font-semibold uppercase tracking-[0.3em]"
             style={{ background: "linear-gradient(135deg, #F43F5E, #B92C9B)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text" }}>
-            Aerial
+            Butler AI
           </p>
           <div>
             <h1 className="text-2xl font-light text-[#f2ede2]">Sign in</h1>

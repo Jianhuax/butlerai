@@ -81,7 +81,7 @@ const phaseLabel: Record<Phase, string> = {
   listening:    "Listening — speak now",
   user_talking: "Listening to you…",
   thinking:     "Thinking…",
-  speaking:     "Aerial is speaking…",
+  speaking:     "Butler AI is speaking…",
 };
 
 export default function InlineVoiceWidget() {
@@ -146,7 +146,7 @@ export default function InlineVoiceWidget() {
             <div className="flex items-center gap-2">
               <Volume2 size={14} className="text-[#F43F5E]" />
               <span className="text-xs uppercase tracking-[0.25em] text-[#9a9a9e]">
-                Aerial
+                Butler AI
               </span>
             </div>
             <button

@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Aerial — Voice-activated hospitality intelligence",
+  title: "Butler AI — Voice-activated hospitality intelligence",
   description:
-    "Every other hotel says 'let me check.' Aerial just answers. Powered by PAR level.",
+    "Every other hotel says 'let me check.' Butler AI just answers. Powered by PAR level.",
 };
 
 export default function RootLayout({

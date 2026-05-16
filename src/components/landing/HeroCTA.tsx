@@ -20,7 +20,7 @@ export default function HeroCTA() {
         className="w-2.5 h-2.5 rounded-full bg-white/60 group-hover:bg-white transition-colors shrink-0"
         aria-hidden
       />
-      Try Aerial
+      Try Butler AI
     </button>
   );
 }

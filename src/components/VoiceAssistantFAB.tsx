@@ -126,7 +126,7 @@ export default function VoiceAssistantFAB() {
             <div className="flex items-center gap-1.5">
               <Volume2 size={13} className="text-[#F43F5E]" />
               <span className="text-[0.7rem] font-semibold uppercase tracking-wide text-[#9a9a9e]">
-                Aerial
+                Butler AI
               </span>
             </div>
             <button

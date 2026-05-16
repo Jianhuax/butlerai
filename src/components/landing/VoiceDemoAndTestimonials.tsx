@@ -41,7 +41,7 @@ export default function VoiceDemoAndTestimonials() {
         <div className="max-w-xl mx-auto text-center">
           <p className="text-sm font-semibold uppercase tracking-[0.3em] mb-10"
             style={{ background: "linear-gradient(135deg, #F43F5E, #B92C9B)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text" }}>
-            Ask Aerial
+            Ask Butler AI
           </p>
           <h2 className="text-4xl sm:text-5xl font-light text-[#f2ede2] mb-6">
             Ask anything.
